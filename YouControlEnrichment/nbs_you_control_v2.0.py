@@ -10,8 +10,8 @@ from extras.models import Tag
 
 class YouControlEnrichment(Script):
     class Meta(Script.Meta):
-        name = "YouControl"
-        description = "Enrich organization data with YouControl"
+        name = "YouControl2.0"
+        description = "Enrich organization data with YouControl2.0"
         scheduling_enabled = False
 
     def youcontrol_search_by_edrpou(self, edrpou: str = None):
